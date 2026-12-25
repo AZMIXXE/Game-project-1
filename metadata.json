@@ -1,0 +1,6 @@
+{
+  "name": "Hearth Isle",
+  "description": "A cozy 3D exploration puzzle game where prompts and photos become sunlit miniature worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

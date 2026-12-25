@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --hud-surface: rgba(30, 26, 22, 0.84);
+    --hud-surface-strong: rgba(24, 21, 18, 0.92);
+    --hud-border: rgba(244, 218, 174, 0.22);
+    --hud-ink: #f6efe3;
+    --hud-muted: rgba(246, 239, 227, 0.68);
+    --hud-accent: #efb454;
+    --hud-accent-ink: #231b11;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #1f1b16;
+    color: var(--hud-ink);
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+
+  input,
+  textarea {
+    user-select: text;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.hud-panel {
+  background-color: var(--hud-surface);
+  border: 1px solid var(--hud-border);
+  box-shadow: 0 12px 32px rgba(10, 8, 5, 0.34), inset 0 1px 0 rgba(255, 244, 224, 0.08);
+}
+
+.hud-panel-strong {
+  background-color: var(--hud-surface-strong);
+  border: 1px solid var(--hud-border);
+  box-shadow: 0 22px 60px rgba(8, 6, 4, 0.52), inset 0 1px 0 rgba(255, 244, 224, 0.1);
+}
+
+.hud-btn {
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.hud-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.hud-btn:active:not(:disabled) {
+  transform: translateY(0px) scale(0.98);
+}
+
+.hud-btn:focus-visible {
+  outline: 2px solid var(--hud-accent);
+  outline-offset: 2px;
+}
+
+.text-shadow-soft {
+  text-shadow: 0 2px 12px rgba(12, 9, 5, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-btn {
+    transition: none;
+  }
+}
